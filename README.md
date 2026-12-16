@@ -31,9 +31,7 @@ Once connected, your assistant can use the Parta Instructional Design tools to:
 - **Brand courses** — create and edit brandings (theme colors, typography, font groups) and apply them to projects
 - **Translate courses** — machine-translate a course into other languages, or exchange translations as XLIFF/CSV files
 - **Export and publish** — build SCORM 1.2/2004, HTML5, PDF, or Markdown exports and push SCORM packages to a connected LMS
-- **Review and collaborate** — comments, tasks, and proposed block changes with a before/after comparison
-
-To compose new custom blocks from grids, flex layouts, and repeatables, connect the companion [Parta Block Builder](https://github.com/Paarta-io/parta-mcp-block-builder) server.
+- **Review course content** — keep review notes and tasks on blocks, and propose block changes with a before/after comparison
 
 ## Connect
 
@@ -41,9 +39,8 @@ Pick your client. Everything reduces to one URL: `https://mcp.parta.io/inst-desi
 
 ### Claude (web, desktop, and mobile apps)
 
-1. Open the **Connectors** settings — [claude.ai/customize/connectors](https://claude.ai/customize/connectors) — and add a **custom connector**.
-2. Name it `Parta Instructional Design` and paste the URL `https://mcp.parta.io/inst-design/v1`.
-3. Click **Connect** and sign in with your Parta account.
+1. Open the **Connectors** settings — [claude.ai/customize/connectors](https://claude.ai/customize/connectors) — and add **Parta Instructional Design** by its URL: `https://mcp.parta.io/inst-design/v1`.
+2. Click **Connect** and sign in with your Parta account.
 
 On Team and Enterprise plans, an organization owner may need to add the connector for the organization first.
 
