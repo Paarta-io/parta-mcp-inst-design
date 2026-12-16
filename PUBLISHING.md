@@ -41,7 +41,7 @@ Add the printed value as a **TXT record on the apex** `parta.io` (not under a
 `_mcp-auth` / `_mcp-registry` selector — MCP uses SPF-style apex placement).
 Wait for DNS to propagate (`dig +short TXT parta.io` should show it).
 
-**Current record** (public key of the key in use — safe to share):
+**Record for the current key** (public key only — safe to share):
 
 | Field | Value |
 | --- | --- |
@@ -57,7 +57,8 @@ parta.io.  IN TXT  "v=MCPv1; k=ed25519; p=5CnXvuT4Z1kU59YFhXYt7kRPTANgXQcsDove49
 Add it **next to** the existing TXT records on `parta.io` (SPF, site verifications) —
 do not edit or replace them. After a key rotation, update this table too.
 
-Check it is live:
+Check it is live — it must print the record before the first publish, otherwise the
+workflow's *Authenticate* step fails:
 
 ```bash
 dig +short TXT parta.io | grep MCPv1
@@ -79,6 +80,8 @@ Then in GitHub:
    publish to the registry (this one included). Never "All repositories".
 3. In this repo: **Settings → Environments → New environment** → name it exactly
    `mcp-registry-publish` (no secret needed there — it is the gate the workflow runs behind).
+   Create it **before the first run**: if the workflow references an environment that does
+   not exist, GitHub creates it on the fly with no protection rules.
 4. **Deployment branches and tags** → restrict to `main` only.
 5. Recommended: add yourself as a **Required reviewer** so each publish pauses for approval.
 
@@ -90,11 +93,20 @@ old one) and the secret.
 
 ## Publishing
 
+Before the first run, check that:
+
+- `dig +short TXT parta.io | grep MCPv1` prints the record from step 2;
+- the organization secret `MCP_PRIVATE_KEY` is granted to this repository;
+- the `mcp-registry-publish` environment exists and is restricted to `main`.
+
+Then:
+
 1. GitHub → **Actions → Publish to MCP Registry → Run workflow**.
 2. Optionally set **version** (e.g. `1.0.1`). The registry rejects re-publishing an
    existing version, so bump it whenever `server.json` hasn't already been bumped.
-3. The run validates `server.json`, authenticates via DNS, publishes, and prints the
-   live listing.
+3. The run installs a pinned, checksum-verified `mcp-publisher` (version and sha256 are
+   set in the workflow — update both together), validates `server.json`, authenticates
+   via DNS, publishes, and prints the live listing.
 
 Verify manually anytime:
 

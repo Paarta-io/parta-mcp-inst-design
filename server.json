@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.parta/inst-design",
   "title": "Parta Instructional Design",
-  "description": "Build Parta courses: projects, sections, pages, template content blocks, and media.",
+  "description": "Build Parta courses: pages, template blocks, media, branding, translations, and SCORM/PDF export.",
   "version": "1.0.0",
-  "websiteUrl": "https://parta.io",
+  "websiteUrl": "https://parta.io/mcp/",
   "repository": {
     "url": "https://github.com/Paarta-io/parta-mcp-inst-design",
     "source": "github"
