@@ -5,6 +5,15 @@
   "description": "Build Parta courses: pages, template blocks, media, branding, translations, and SCORM/PDF export.",
   "version": "1.0.0",
   "websiteUrl": "https://parta.io/mcp/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Paarta-io/parta-mcp-inst-design/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Paarta-io/parta-mcp-inst-design",
     "source": "github"
