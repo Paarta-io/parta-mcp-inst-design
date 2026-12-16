@@ -1,13 +1,14 @@
 {
   "name": "mcp-inst-design",
-  "description": "Design and build Parta courses from Claude Code: create projects, sections, pages, and template-based content blocks, upload media, and assemble structured learning experiences — powered by Parta's hosted Instructional Design MCP server.",
+  "description": "Design and build Parta courses from Claude Code: create and organize projects, sections, pages, and template-based content blocks, upload media, apply branding, translate courses, and export them as SCORM, HTML5, or PDF — powered by Parta's hosted Instructional Design MCP server.",
   "version": "1.0.0",
   "author": {
     "name": "Parta.IO",
     "email": "support@parta.io"
   },
-  "homepage": "https://parta.io",
-  "repository": "https://github.com/paarta-io/parta-mcp-inst-design",
+  "homepage": "https://parta.io/mcp/",
+  "repository": "https://github.com/Paarta-io/parta-mcp-inst-design",
+  "privacyPolicyUrl": "https://parta.s3.us-east-1.amazonaws.com/Parta.io+Privacy+Policy.pdf",
   "keywords": [
     "parta",
     "mcp",
@@ -17,6 +18,8 @@
     "e-learning",
     "edtech",
     "lms",
+    "scorm",
+    "translation",
     "curriculum",
     "training"
   ],

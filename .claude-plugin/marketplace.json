@@ -1,6 +1,6 @@
 {
   "name": "parta-io",
-  "description": "Official parta.io plugins for Claude Code — connect Claude to the parta.io platform for designing, building, and managing courses.",
+  "description": "Official parta.io plugin for Claude Code — connect Claude to the Parta platform to design, build, translate, and export courses.",
   "owner": {
     "name": "Parta.IO",
     "email": "support@parta.io"
@@ -9,7 +9,7 @@
     {
       "name": "mcp-inst-design",
       "source": "./",
-      "description": "Design and build Parta courses from Claude Code through Parta's hosted Instructional Design MCP server. Built for instructional designers.",
+      "description": "Design, build, translate, and export Parta courses from Claude Code through Parta's hosted Instructional Design MCP server. Built for instructional designers.",
       "category": "education",
       "tags": [
         "parta",
@@ -19,7 +19,9 @@
         "templates",
         "quizzes",
         "assessments",
-        "media-library"
+        "media-library",
+        "translation",
+        "scorm"
       ]
     }
   ]
